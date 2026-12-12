@@ -9,6 +9,8 @@ Verwaltet mehrere **parallel stattfindende Konferenzen** (je Raum ein Timer), gl
 - Das Dashboard zeigt Countdown, Ist-Start, Prognose-Ende, Verzug und einen Zeitverlauf (Plan gegen Ist/Prognose) aller Konferenzen des Raums.
 - Verzug wird **rot**, früher als geplant **grün** dargestellt.
 
+<img width="1476" height="1683" alt="Bildschirmfoto vom 2026-12-12 14-40-35" src="https://github.com/user-attachments/assets/d9521cd4-baa7-4e62-86b5-d4d0f98b959c" />
+
 ## Installation
 
 1. Ordner `custom_components/konferenz_manager` in dein Home-Assistant-Verzeichnis `/config/custom_components/` kopieren.
