@@ -1,3 +1,5 @@
+Ein Produkt von der Schülerfirma dispektrum  (https://www.dispektrum.ebgl.de)  <img width="200" height="200" alt="logodispektrum" src="https://github.com/user-attachments/assets/dd5bf181-4881-4ee9-b78e-73ff8ef0039a" />
+
 # Konferenz-Manager für Home Assistant
 
 Verwaltet mehrere **parallel stattfindende Konferenzen** (je Raum ein Timer), gleicht sie mit der **echten Uhrzeit** ab und zeigt **Verzug** rot an.
@@ -10,7 +12,8 @@ Verwaltet mehrere **parallel stattfindende Konferenzen** (je Raum ein Timer), gl
 
 1. Ordner `custom_components/konferenz_manager` in dein Home-Assistant-Verzeichnis `/config/custom_components/` kopieren.
 2. Home Assistant neu starten.
-3. *Einstellungen → Geräte & Dienste → Integration hinzufügen → Konferenz-Manager* (keine weiteren Eingaben).
+3. *Einstellungen → Geräte & Dienste → Integration hinzufügen → Konferenz-
+Manager* (keine weiteren Eingaben).
 4. Dashboard bearbeiten → *Karte hinzufügen* → **Manuell**:
 
 ```yaml
