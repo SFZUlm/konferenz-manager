@@ -119,7 +119,3 @@ actions:
 
 - `tests/` – Logik (Verzug, früher Start, Pause, Überzug, CSV, lange Pläne), `python -m pytest tests`; `card_ui_check.py` prüft die Karte im Browser (Entsperren, Upload, Zeitverlauf) mit Playwright
 - `tests_ha/` – Integration gegen echtes Home-Assistant-Core (Config Flow, Sensoren, Services, Upload, Persistenz), benötigt `pytest-homeassistant-custom-component`; getrennt von `tests/` ausführen.
-
-## Logo
-
-Oben rechts zeigt die Karte das dispektrum-Logo. Die Datei liegt in `custom_components/konferenz_manager/frontend/dispektrum-logo.png` und lässt sich durch ein anderes PNG (am besten quadratisch) mit gleichem Namen ersetzen. Mit `show_logo: false` wird es ausgeblendet.
