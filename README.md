@@ -1,4 +1,5 @@
-Ein Produkt von der Schülerfirma dispektrum  (https://www.dispektrum.ebgl.de)  <img width="200" height="200" alt="logodispektrum" src="https://github.com/user-attachments/assets/dd5bf181-4881-4ee9-b78e-73ff8ef0039a" />
+Ein Produkt von der Schülerfirma dispektrum  (https://www.dispektrum.rbgl.de)  
+<img width="200" height="200" alt="logodispektrum" class="rechts" src="https://github.com/user-attachments/assets/dd5bf181-4881-4ee9-b78e-73ff8ef0039a" />
 
 # Konferenz-Manager für Home Assistant
 
