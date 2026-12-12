@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Konferenz-Manager",
+        "description": "Der Konferenz-Manager verwaltet Timer, Verzug und Zeitplan für parallel stattfindende Konferenzräume. Es sind keine weiteren Angaben nötig. Den Konferenzplan lädst du danach als CSV auf dem Dashboard hoch."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Der Konferenz-Manager ist bereits eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kennwort ändern",
+        "description": "Dieses Kennwort schaltet auf der Karte die Buttons und den CSV-Upload frei. Das bisherige Kennwort wird ersetzt.",
+        "data": {
+          "password": "Neues Kennwort"
+        }
+      }
+    },
+    "error": {
+      "too_short": "Das Kennwort muss mindestens 4 Zeichen lang sein."
+    }
+  }
+}

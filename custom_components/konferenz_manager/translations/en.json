@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Conference Manager",
+        "description": "Manages timers, delay and schedule for parallel conference rooms. No further input needed. Upload the schedule as CSV on the dashboard afterwards."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Conference Manager is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Change password",
+        "description": "This password unlocks the buttons and the CSV upload on the card. The previous password is replaced.",
+        "data": {
+          "password": "New password"
+        }
+      }
+    },
+    "error": {
+      "too_short": "The password must be at least 4 characters long."
+    }
+  }
+}

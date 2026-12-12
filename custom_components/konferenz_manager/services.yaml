@@ -1,0 +1,64 @@
+start:
+  fields: &room_fields
+    room:
+      required: false
+      example: "Raum A"
+      selector:
+        text:
+    password:
+      required: false
+      selector:
+        text:
+          type: password
+pause:
+  fields: *room_fields
+resume:
+  fields: *room_fields
+toggle:
+  fields: *room_fields
+finish:
+  fields: *room_fields
+reset:
+  fields: *room_fields
+restart:
+  fields: *room_fields
+next:
+  fields: *room_fields
+previous:
+  fields: *room_fields
+import_csv:
+  fields:
+    path:
+      required: false
+      example: "/config/konferenzplan.csv"
+      selector:
+        text:
+    content:
+      required: false
+      selector:
+        text:
+          multiline: true
+    mode:
+      required: false
+      default: replace
+      selector:
+        select:
+          options:
+            - replace
+            - append
+    date:
+      required: false
+      selector:
+        date:
+    password:
+      required: false
+      selector:
+        text:
+          type: password
+clear_plan:
+  fields:
+    password:
+      required: false
+      selector:
+        text:
+          type: password
