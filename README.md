@@ -1,4 +1,4 @@
-Ein Produkt von der Schülerfirma dispektrum  (https://www.dispektrum.rbgl.de)am Robert-Bosch-Gymnasium Langenau.
+Ein Produkt von der Schülerfirma dispektrum  (https://www.dispektrum.rbgl.de)  am Robert-Bosch-Gymnasium Langenau.
 <img width="200" height="200" alt="logodispektrum" class="rechts" src="https://github.com/user-attachments/assets/dd5bf181-4881-4ee9-b78e-73ff8ef0039a" />
 
 # Konferenz-Manager für Home Assistant
