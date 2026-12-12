@@ -65,7 +65,7 @@ Trennzeichen `;`, `,` oder Tab, UTF-8 oder Excel-Kodierung. Pflichtspalten (Name
 
 **Räume:** Der Raumname wird genau so angezeigt, wie er in der CSV steht (Schreibweise der ersten Zeile). Es werden nur die **ersten zwei Räume** der Datei verwendet, in der Reihenfolge ihres ersten Auftretens (der erste steht links bzw. oben). Als Raumname ist jeder Text möglich, auch mit Sonderzeichen, Ziffern oder Umlauten. Räume werden am exakten Namen unterschieden („Raum 1“ und „Raum-1“ sind zwei Räume). Alle Zeilen mit identischem Raumnamen gehören zusammen, Groß-/Kleinschreibung und mehrfache Leerzeichen spielen dabei keine Rolle. Zeilen weiterer Räume werden ignoriert, die Karte meldet das nach dem Upload als Hinweis.
 
-Weitere Spalten (z. B. Referent) bleiben als Zusatzinfo erhalten. Zeiten können `09:30`, `2026-12-11 09:30` oder `11.12.2026 09:30` lauten. Zeilen mit Fehlern werden übersprungen und gemeldet, der Rest wird importiert. Ein Beispiel liegt bei: `beispiel-konferenzplan.csv`.
+Weitere Spalten (z. B. Klasse/Referent) bleiben als Zusatzinfo erhalten. Zeiten können `09:30`, `2026-12-11 09:30` oder `11.12.2026 09:30` lauten. Zeilen mit Fehlern werden übersprungen und gemeldet, der Rest wird importiert. Ein Beispiel liegt bei: `beispiel-konferenzplan.csv`.
 
 **Upload:** Button „CSV hochladen“ auf der Karte (ersetzt den bestehenden Plan), oder per Service `konferenz_manager.import_csv` mit `path` (Datei muss in `/config` liegen oder in `allowlist_external_dirs` stehen) oder `content`.
 
