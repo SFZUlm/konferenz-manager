@@ -13,6 +13,37 @@ Verwaltet mehrere **parallel stattfindende Konferenzen** (je Raum ein Timer), gl
 
 ## Installation
 
+### Schnellinstallation (ein Befehl)
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/SFZUlm/konferenz-manager/main/install.sh | sh
+```
+
+(ohne `curl`: `wget -qO- https://raw.githubusercontent.com/SFZUlm/konferenz-manager/main/install.sh | sh`)
+
+Wo ausführen?
+
+| Installation | Wo |
+|---|---|
+| Home Assistant OS / Supervised | im Add-on „Terminal & SSH“ bzw. „Advanced SSH & Web Terminal“ |
+| Home Assistant Container (Docker/Podman) | auf dem Docker-Host (mit `sudo` bzw. als root) |
+| Home Assistant Core (venv) | auf dem Server, auf dem `hass` läuft (mit `sudo` bzw. als root) |
+| YunoHost (`homeassistant_ynh`) | auf dem YunoHost-Server als root (`sudo -i`) |
+
+Das Script findet den Konfigurationsordner automatisch (laufender `hass`-Prozess, Docker-Mount von `/config`, bekannte Pfade wie `/config`, `/homeassistant`, `/home/yunohost.app/homeassistant`, `~/.homeassistant`), kopiert die Integration nach `custom_components/konferenz_manager`, setzt den Dateibesitzer passend und startet Home Assistant neu (`ha core restart`, `docker restart` bzw. `systemctl restart`). Erneutes Ausführen aktualisiert die Integration.
+
+Optionen (Umgebungsvariablen hinter dem `|`):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/SFZUlm/konferenz-manager/main/install.sh | KM_CONFIG_DIR=/pfad/zur/config sh   # Ordner fest vorgeben
+curl -fsSL https://raw.githubusercontent.com/SFZUlm/konferenz-manager/main/install.sh | KM_NO_RESTART=1 sh                  # nicht neu starten
+curl -fsSL https://raw.githubusercontent.com/SFZUlm/konferenz-manager/main/install.sh | KM_REF=v1.3.2 sh                    # bestimmter Branch/Tag
+```
+
+Danach weiter mit Schritt 3 unten.
+
+### Manuelle Installation
+
 1. Ordner `custom_components/konferenz_manager` in dein Home-Assistant-Verzeichnis `/config/custom_components/` kopieren.
 2. Home Assistant neu starten.
 3. *Einstellungen → Geräte & Dienste → Integration hinzufügen → Konferenz-
